@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Timber/Timber.vcxproj" Id="cb5011bd-ef47-44af-b39b-f11bbcce5a88" />
+</Solution>
